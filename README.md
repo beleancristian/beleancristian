@@ -10,7 +10,7 @@
 
 I'm Cristian, founder of **[SmartyKids Târgu Mureș](https://startcurs.ro)**, a center in Romania where children train their attention, memory and thinking. Before opening it in 2022, I spent eleven years in the Romanian Special Forces and eight in private security across Africa and Asia.
 
-I design the software I need and build it with Claude Code and Codex. These are the projects I can share.
+I design the software I need and build it with Claude Code and Codex: apps for Android and the web, courses for children, and tools that run a small business.
 
 ## Projects
 
@@ -59,49 +59,40 @@ I design the software I need and build it with Claude Code and Codex. These are 
   </tr>
 </table>
 
-## More code
-
-<table>
-  <tr>
-    <td width="250"><b><a href="https://github.com/beleancristian/pen-latency-lab">Pen Latency Lab</a></b></td>
-    <td width="596">Stylus latency measured at 240 frames per second, and 23 attempts to reduce it.</td>
-  </tr>
-  <tr>
-    <td width="250"><b><a href="https://github.com/beleancristian/smooth-desktop-tools">Smooth Desktop Tools</a></b></td>
-    <td width="596">15 tools I added to <a href="https://github.com/fursonek/smooth">Smooth</a>, the Windows 11 taskbar by fursonek.</td>
-  </tr>
-  <tr>
-    <td width="250"><b><a href="https://github.com/beleancristian/mba-portal">MBA Portal</a></b></td>
-    <td width="596">The business course I built for my own learning, with simulators and exams.</td>
-  </tr>
-  <tr>
-    <td width="250"><b><a href="https://github.com/beleancristian/vedic-math-course">Vedic Math Course</a></b></td>
-    <td width="596">55 mental math concepts with teaching guides and generated exercises.</td>
-  </tr>
-  <tr>
-    <td width="250"><b><a href="https://github.com/beleancristian/memoratoare-primar">Memoratoare</a></b></td>
-    <td width="596">Printable study booklets, from age five to fourth grade.</td>
-  </tr>
-  <tr>
-    <td width="250"><b><a href="https://github.com/beleancristian/local-directory-tools">Local Directory Tools</a></b></td>
-    <td width="596">Place identity checks and event data for a local family guide.</td>
-  </tr>
-  <tr>
-    <td width="250"><b><a href="https://github.com/beleancristian/mcp-email-marketing">MCP Email Marketing</a></b></td>
-    <td width="596">Connects AI assistants to Vbout and Acumbamail.</td>
-  </tr>
-</table>
-
 ## Live products
 
 <table>
   <tr>
-    <td width="250"><b><a href="https://einvitatii.ro">eInvitații.ro</a></b></td>
-    <td width="596">Birthday invitations for children, personalised online and ready to share on WhatsApp.</td>
+    <td width="846"><img src="assets/icons/einvitatii.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://einvitatii.ro">eInvitații.ro</a></b><br>Birthday invitations for children, personalised online and ready to share on WhatsApp.</td>
   </tr>
   <tr>
-    <td width="250"><b><a href="https://activitatimures.ro">ActivitățiMureș.ro</a></b></td>
-    <td width="596">A guide for parents to places and events for children in Mureș county.</td>
+    <td width="846"><img src="assets/icons/activitatimures.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://activitatimures.ro">ActivitățiMureș.ro</a></b><br>A guide for parents to places and events for children in Mureș county.</td>
+  </tr>
+</table>
+
+## More code
+
+<table>
+  <tr>
+    <td width="846"><img src="assets/icons/latency.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/pen-latency-lab">Pen Latency Lab</a></b><br>Stylus latency measured at 240 frames per second, and 23 attempts to reduce it.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/desktop.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/smooth-desktop-tools">Smooth Desktop Tools</a></b><br>15 tools I added to <a href="https://github.com/fursonek/smooth">Smooth</a>, the Windows 11 taskbar by fursonek.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/mba.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/mba-portal">MBA Portal</a></b><br>The business course I built for my own learning, with simulators and exams.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/vedic.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/vedic-math-course">Vedic Math Course</a></b><br>55 mental math concepts with teaching guides and generated exercises.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/booklet.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/memoratoare-primar">Memoratoare</a></b><br>Printable study booklets, from age five to fourth grade.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/places.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/local-directory-tools">Local Directory Tools</a></b><br>Place identity checks and event data for a local family guide.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/mcp.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/mcp-email-marketing">MCP Email Marketing</a></b><br>Connects AI assistants to Vbout and Acumbamail.</td>
   </tr>
 </table>
 
