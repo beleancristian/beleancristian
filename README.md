@@ -12,7 +12,7 @@ I'm Cristian, founder of **[SmartyKids Târgu Mureș](https://startcurs.ro)**, a
 
 I design the software I need and build it with Claude Code and Codex: apps for Android and the web, courses for children, and tools that run a small business.
 
-## Projects
+## Featured work
 
 <table>
   <tr>
