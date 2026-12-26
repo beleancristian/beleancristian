@@ -37,10 +37,10 @@ I design the software I need and build it with Claude Code and Codex: apps for A
       <p><sub><b>TypeScript</b> · React · PostgreSQL</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/ocean.webp" width="100%" alt="The animal catalog and the lesson path">
-      <h3>Coborârea în ocean</h3>
+      <a href="https://github.com/beleancristian/ocean-lessons"><img src="assets/ocean.webp" width="100%" alt="The animal catalog and the lesson path"></a>
+      <h3><a href="https://github.com/beleancristian/ocean-lessons">Coborârea în ocean</a></h3>
       <p>A marine biology course for children. Sixty short lessons take them from the surface to the Mariana Trench.</p>
-      <p><sub><b>JavaScript</b> · Code coming soon</sub></p>
+      <p><sub><b>JavaScript</b> · No framework</sub></p>
     </td>
   </tr>
   <tr>
@@ -87,6 +87,12 @@ I design the software I need and build it with Claude Code and Codex: apps for A
   </tr>
   <tr>
     <td width="846"><img src="assets/icons/booklet.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/memoratoare-primar">Memoratoare</a></b><br>Printable study booklets, from age five to fourth grade.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/places.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/local-directory-tools">Local Directory Tools</a></b><br>Place identity checks and event data for a local family guide.</td>
+  </tr>
+  <tr>
+    <td width="846"><img src="assets/icons/mcp.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b><a href="https://github.com/beleancristian/mcp-email-marketing">MCP Email Marketing</a></b><br>Connects AI assistants to Vbout and Acumbamail.</td>
   </tr>
 </table>
 
